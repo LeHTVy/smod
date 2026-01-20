@@ -1,0 +1,27 @@
+# Model files (quá lớn cho GitHub)
+Qwen2.5-7B-Instruct/
+Qwen2.5/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+.venv
+
+# Git repo trong subfolder (nếu Qwen folders có .git)
+*/.git/
+
+# Training outputs
+saves/
+outputs/
+logs/
+*.pt
+*.pth
+*.safetensors
+*.bin
+
+# Cache
+.cache/
+*.cache
